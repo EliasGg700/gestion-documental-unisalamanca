@@ -37,13 +37,13 @@ export function ConstructionStatus() {
             <Wrench size={16} className="progress-label-icon" aria-hidden="true" />
             Estado actual del desarrollo
           </div>
-          <span className="progress-percent">45% completado</span>
+          <span className="progress-percent">83% completado</span>
         </div>
 
         <div
           className="progress-track"
           role="progressbar"
-          aria-valuenow={45}
+          aria-valuenow={83}
           aria-valuemin={0}
           aria-valuemax={100}
           aria-label="Progreso de construcción de Gestión Documental"
