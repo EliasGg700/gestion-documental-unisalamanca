@@ -13,8 +13,6 @@ export function ConstructionStatus() {
         Estamos construyendo <span>Gestión Documental</span>
       </h1>
 
-      <p className="hero-subtitle">Sistema de Gestión Documental Institucional</p>
-
       <div className="hero-logo-wrap">
         <img
           src="/logo-unisalamanca.png"
